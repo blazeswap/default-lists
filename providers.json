@@ -838,14 +838,6 @@
     },
     {
       "chainId": 14,
-      "name": "ScandiNodes FTSO",
-      "description": "We are proud to be part of Flare Networks. We have a responsibility and take our role as a signal provider very serious. We do not only provide data estimates. We provide good estimates, for maximum returns.",
-      "url": "https://ftso.scandinodes.com",
-      "address": "0xB6d771E1892EB2c04b136C13Abe23390022e8206",
-      "logoURI": "https://raw.githubusercontent.com/TowoLabs/ftso-signal-providers/master/assets/0xB6d771E1892EB2c04b136C13Abe23390022e8206.png"
-    },
-    {
-      "chainId": 14,
       "name": "Scintilla",
       "description": "High accuracy signal provider to the Flare Network.",
       "url": "https://www.scintilla.io",
@@ -1830,14 +1822,6 @@
       "url": "https://sakura-japan.com",
       "address": "0x1a696Acb220a4f76153c779f828d0Ba99028770a",
       "logoURI": "https://raw.githubusercontent.com/TowoLabs/ftso-signal-providers/master/assets/0x1a696Acb220a4f76153c779f828d0Ba99028770a.png"
-    },
-    {
-      "chainId": 19,
-      "name": "ScandiNodes FTSO",
-      "description": "We are proud to be part of Flare Networks. We have a responsibility and take our role as a signal provider very serious. We do not only provide data estimates. We provide good estimates, for maximum returns.",
-      "url": "https://ftso.scandinodes.com",
-      "address": "0x4ed9e5b82CE66311Ac2230D2FCCc5202D7B8c083",
-      "logoURI": "https://raw.githubusercontent.com/TowoLabs/ftso-signal-providers/master/assets/0x4ed9e5b82CE66311Ac2230D2FCCc5202D7B8c083.png"
     },
     {
       "chainId": 19,
